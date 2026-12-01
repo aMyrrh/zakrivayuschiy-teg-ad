@@ -1,18 +1,146 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Закрывающий тег</title>
-    <link rel="stylesheet" href="./fonts/fonts.css" />
-    <link rel="stylesheet" href="./styles/variables.css" />
-    <link rel="stylesheet" href="./styles/globals.css" />
-    <link rel="stylesheet" href="./styles/style.css" />
-    <link rel="stylesheet" href="./styles/animations.css" />
-  </head>
-  <body class="page">
-    <header class="header"></header>
-    <main></main>
-    <script src="./scripts/like.js"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Закрывающий тег</title>
+  <link rel="icon" href="./images/favicon.ico" sizes="any">
+  <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./images/apple-touch-icon.png">
+  <link rel="stylesheet" href="./fonts/fonts.css">
+  <link rel="stylesheet" href="./styles/variables.css">
+  <link rel="stylesheet" href="./styles/globals.css">
+  <link rel="stylesheet" href="./styles/style.css">
+  <link rel="stylesheet" href="./styles/animations.css">
+  <script src="./scripts/like.js" defer></script>
+  <script src="./scripts/dialoёg.js" defer></script>
+</head>
+<body class="page">
+  <header class="header content-width">
+    <p class="header__logo" aria-hidden="true">&lt;/HTML&gt;</p>
+    <h1 class="header__title">Закрывающий тег</h1>
+  </header>
+  <main class="content-width">
+    <div class="cards">
+      <article class="card">
+        <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+        <div class="card__picture">
+          <img class="card__image filter-1" src="./images/memory-1.svg" alt="Пиксельный пейзаж — этап 1" width="700" height="700">
+          <span class="card__label">Старт</span>
+        </div>
+        <div class="card__body">
+          <p>Первый шаг оказался самым важным. Разобрался с редактором и впервые увидел результат в браузере.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Нравится"><svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" fill="var(--contour-color)" d="M7 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-9v-3h-3v-3h-3v-3H7v-3H4V9h3zm3 3v3H7v6h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3v-6h-3V9h-3v3h-3v3h-9v-3h-3V9z"/><path class="main-body" fill="transparent" d="M10 9h3v3h3v3h9v-3h3V9h3v3h3v6h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3v-3H7v-6h3z"/><path class="core" fill="transparent" d="M13 15h6v3h3v-3h6v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/></g><path class="sparks" fill="var(--animation-fill-color)" d="M4 1h3v3H4zm13 1h3v3h-3zm16-1h3v3h-3zM0 16h3v3H0zm36 0h3v3h-3zM5 30h3v3H5zm27 0h3v3h-3z"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+        <div class="card__picture">
+          <img class="card__image filter-2" src="./images/memory-2.svg" alt="Пиксельный пейзаж — этап 2" width="700" height="700" loading="lazy">
+          <span class="card__label">Любопытство</span>
+        </div>
+        <div class="card__body">
+          <p>Из отдельных тегов и правил постепенно начала складываться целая страница.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Нравится"><svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" fill="var(--contour-color)" d="M7 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-9v-3h-3v-3h-3v-3H7v-3H4V9h3zm3 3v3H7v6h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3v-6h-3V9h-3v3h-3v3h-9v-3h-3V9z"/><path class="main-body" fill="transparent" d="M10 9h3v3h3v3h9v-3h3V9h3v3h3v6h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3v-3H7v-6h3z"/><path class="core" fill="transparent" d="M13 15h6v3h3v-3h6v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/></g><path class="sparks" fill="var(--animation-fill-color)" d="M4 1h3v3H4zm13 1h3v3h-3zm16-1h3v3h-3zM0 16h3v3H0zm36 0h3v3h-3zM5 30h3v3H5zm27 0h3v3h-3z"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">1 спринт: А если не получится?</h2>
+        <div class="card__picture">
+          <img class="card__image filter-3" src="./images/memory-3.svg" alt="Пиксельный пейзаж — этап 3" width="700" height="700" loading="lazy">
+          <span class="card__label">Сомнение</span>
+        </div>
+        <div class="card__body">
+          <p>Когда вёрстка расползалась, помогало проверять по одному блоку и искать причину в инспекторе.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Нравится"><svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" fill="var(--contour-color)" d="M7 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-9v-3h-3v-3h-3v-3H7v-3H4V9h3zm3 3v3H7v6h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3v-6h-3V9h-3v3h-3v3h-9v-3h-3V9z"/><path class="main-body" fill="transparent" d="M10 9h3v3h3v3h9v-3h3V9h3v3h3v6h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3v-3H7v-6h3z"/><path class="core" fill="transparent" d="M13 15h6v3h3v-3h6v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/></g><path class="sparks" fill="var(--animation-fill-color)" d="M4 1h3v3H4zm13 1h3v3h-3zm16-1h3v3h-3zM0 16h3v3H0zm36 0h3v3h-3zM5 30h3v3H5zm27 0h3v3h-3z"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+        <div class="card__picture">
+          <img class="card__image filter-4" src="./images/memory-4.svg" alt="Пиксельный пейзаж — этап 4" width="700" height="700" loading="lazy">
+          <span class="card__label">Точность</span>
+        </div>
+        <div class="card__body">
+          <p>Сравнение с макетом научило замечать отступы, размеры текста и выравнивание.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Нравится"><svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" fill="var(--contour-color)" d="M7 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-9v-3h-3v-3h-3v-3H7v-3H4V9h3zm3 3v3H7v6h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3v-6h-3V9h-3v3h-3v3h-9v-3h-3V9z"/><path class="main-body" fill="transparent" d="M10 9h3v3h3v3h9v-3h3V9h3v3h3v6h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3v-3H7v-6h3z"/><path class="core" fill="transparent" d="M13 15h6v3h3v-3h6v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/></g><path class="sparks" fill="var(--animation-fill-color)" d="M4 1h3v3H4zm13 1h3v3h-3zm16-1h3v3h-3zM0 16h3v3H0zm36 0h3v3h-3zM5 30h3v3H5zm27 0h3v3h-3z"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+        <div class="card__picture">
+          <img class="card__image filter-5" src="./images/memory-5.svg" alt="Пиксельный пейзаж — этап 5" width="700" height="700" loading="lazy">
+          <span class="card__label">Поддержка</span>
+        </div>
+        <div class="card__body">
+          <p>Чужой взгляд помогает увидеть ошибку, мимо которой уже несколько раз прошёл.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Нравится"><svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" fill="var(--contour-color)" d="M7 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-9v-3h-3v-3h-3v-3H7v-3H4V9h3zm3 3v3H7v6h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3v-6h-3V9h-3v3h-3v3h-9v-3h-3V9z"/><path class="main-body" fill="transparent" d="M10 9h3v3h3v3h9v-3h3V9h3v3h3v6h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3v-3H7v-6h3z"/><path class="core" fill="transparent" d="M13 15h6v3h3v-3h6v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/></g><path class="sparks" fill="var(--animation-fill-color)" d="M4 1h3v3H4zm13 1h3v3h-3zm16-1h3v3h-3zM0 16h3v3H0zm36 0h3v3h-3zM5 30h3v3H5zm27 0h3v3h-3z"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+        <div class="card__picture">
+          <img class="card__image filter-6" src="./images/memory-6.svg" alt="Пиксельный пейзаж — этап 6" width="700" height="700" loading="lazy">
+          <span class="card__label">Поиск</span>
+        </div>
+        <div class="card__body">
+          <p>Если решение усложняется, полезно вернуться к структуре страницы и попробовать другой способ.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Нравится"><svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" fill="var(--contour-color)" d="M7 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-9v-3h-3v-3h-3v-3H7v-3H4V9h3zm3 3v3H7v6h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3v-6h-3V9h-3v3h-3v3h-9v-3h-3V9z"/><path class="main-body" fill="transparent" d="M10 9h3v3h3v3h9v-3h3V9h3v3h3v6h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3v-3H7v-6h3z"/><path class="core" fill="transparent" d="M13 15h6v3h3v-3h6v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/></g><path class="sparks" fill="var(--animation-fill-color)" d="M4 1h3v3H4zm13 1h3v3h-3zm16-1h3v3h-3zM0 16h3v3H0zm36 0h3v3h-3zM5 30h3v3H5zm27 0h3v3h-3z"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+        <div class="card__picture">
+          <img class="card__image filter-7" src="./images/memory-7.svg" alt="Пиксельный пейзаж — этап 7" width="700" height="700" loading="lazy">
+          <span class="card__label">Пауза</span>
+        </div>
+        <div class="card__body">
+          <p>Иногда короткий перерыв и разбиение задачи на шаги помогают лучше, чем ещё одна попытка вслепую.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Нравится"><svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" fill="var(--contour-color)" d="M7 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-9v-3h-3v-3h-3v-3H7v-3H4V9h3zm3 3v3H7v6h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3v-6h-3V9h-3v3h-3v3h-9v-3h-3V9z"/><path class="main-body" fill="transparent" d="M10 9h3v3h3v3h9v-3h3V9h3v3h3v6h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3v-3H7v-6h3z"/><path class="core" fill="transparent" d="M13 15h6v3h3v-3h6v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/></g><path class="sparks" fill="var(--animation-fill-color)" d="M4 1h3v3H4zm13 1h3v3h-3zm16-1h3v3h-3zM0 16h3v3H0zm36 0h3v3h-3zM5 30h3v3H5zm27 0h3v3h-3z"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">«Сейчас я здесь»</h2>
+        <div class="card__picture">
+          <img class="card__image filter-8" src="./images/memory-8.svg" alt="Пиксельный пейзаж — этап 8" width="700" height="700" loading="lazy">
+          <span class="card__label">Дальше</span>
+        </div>
+        <div class="card__body">
+          <p>Теперь могу собрать адаптивную страницу и объяснить, как её разметка связана со стилями и поведением.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Нравится"><svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" fill="var(--contour-color)" d="M7 6h9v3h3v3h3V9h3V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-9v-3h-3v-3h-3v-3H7v-3H4V9h3zm3 3v3H7v6h3v3h3v3h3v3h3v3h3v-3h3v-3h3v-3h3v-3h3v-6h-3V9h-3v3h-3v3h-9v-3h-3V9z"/><path class="main-body" fill="transparent" d="M10 9h3v3h3v3h9v-3h3V9h3v3h3v6h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3v-3H7v-6h3z"/><path class="core" fill="transparent" d="M13 15h6v3h3v-3h6v6h-3v3h-3v3h-3v-3h-3v-3h-3z"/></g><path class="sparks" fill="var(--animation-fill-color)" d="M4 1h3v3H4zm13 1h3v3h-3zm16-1h3v3h-3zM0 16h3v3H0zm36 0h3v3h-3zM5 30h3v3H5zm27 0h3v3h-3z"/></svg></button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <button class="button save-button" id="save-button" type="button" aria-haspopup="dialog"><svg class="disk" width="21" height="21" aria-hidden="true"><use href="./svg/floppy.svg#floppy"></use></svg><span class="button__text">Сохранить на память</span></button>
+  </main>
+  <dialog class="save-dialog" id="save-dialog" aria-labelledby="save-message">
+    <svg class="disk" width="21" height="21" aria-hidden="true"><use href="./svg/floppy.svg#floppy"></use></svg>
+    <p id="save-message">Вставьте дискету, чтобы продолжить</p>
+    <form method="dialog"><button class="button" type="submit"><span class="button__text">ОК</span></button></form>
+  </dialog>
+</body>
 </html>
